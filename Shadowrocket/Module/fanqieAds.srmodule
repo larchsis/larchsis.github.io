@@ -1,4 +1,4 @@
-﻿#!name=自用番茄小说去广告
+#!name=自用番茄小说去广告
 #!desc=自用番茄小说去广告
 
 [Rule]
@@ -65,6 +65,7 @@ IP-CIDR,101.36.166.16/32,REJECT,no-resolve
 IP-CIDR,180.96.2.114/32,REJECT,no-resolve
 
 [URL Rewrite]
+^https?:\/\/.+\.douyincdn\.com\/thirdgame/stream-\d+\.flv.* - reject
 ^https?:\/\/.+\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/(get_ads|stats|settings)\/ - reject
 ^https?:\/\/.+\.pglstatp-toutiao\.com\/.+\/toutiao\.mp4 - reject
 ^https?:\/\/.+\.(pglstatp-toutiao|pstatp)\.com\/(obj|img)\/(ad-app-package|ad)\/.+ - reject
