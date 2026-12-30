@@ -2,6 +2,7 @@
 #!desc=自用番茄小说去广告
 
 [Rule]
+DOMAIN-SUFFIX,adjust.cn,REJECT
 DOMAIN,mon.toutiaocloud.net,REJECT
 DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com,REJECT
 DOMAIN,p3-developer.bytemaimg.com,REJECT
